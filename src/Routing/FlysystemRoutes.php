@@ -128,6 +128,7 @@ class FlysystemRoutes implements ContainerInjectionInterface {
           ]
         );
       }
+    }
 
       // Public image route that proxies the response through Drupal.
       // Remote drivers which implement ImageStyleGenerationTrait won't use this
@@ -175,7 +176,6 @@ class FlysystemRoutes implements ContainerInjectionInterface {
           'filepath' => '.+',
         ]
       );
-    }
     return $routes;
   }
 
